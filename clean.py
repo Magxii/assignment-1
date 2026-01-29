@@ -24,3 +24,5 @@ if __name__ == '__main__':
 
     cleaned = clean(args.input1, args.input2)
     cleaned.to_csv(args.output, index=False)
+    print(f'Cleaned data saved to {args.output}')
+    print(cleaned.shape)
